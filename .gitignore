@@ -1,0 +1,12 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+.voice-loop/
+**/private-author-profile.md
+**/voice-profile.md
+**/author-profile.md
+**/private/
+**/samples/
+**/drafts/
+**/feedback/

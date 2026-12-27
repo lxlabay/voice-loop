@@ -1,0 +1,4 @@
+interface:
+  display_name: "Voice Loop"
+  short_description: "Write in your voice and learn from your edits"
+  default_prompt: "Use $voice-loop to turn my ideas into a post in my own voice."
