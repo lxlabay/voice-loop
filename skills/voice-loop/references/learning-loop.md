@@ -14,6 +14,7 @@ For every meaningful difference:
    - A new edit with no stated preference: log it under Observations with its date, channel, piece and a count of 1. Ask once, for the whole comparison, whether any of the changes is a standing preference.
    - The edit matches a logged observation from a different piece: raise the count. At 2 pieces propose a rule as TENTATIVE; at 3 or more, as OBSERVED. Several edits within one piece count once.
    - The author calls it a one-off: don't count it. If they reject a proposed rule, mark the observation declined and don't propose it again unless they raise it.
+   Use only these statuses in the Observations table: `open` (logged), `proposed` (rule awaiting the author's answer), `promoted` (approved; add the rule ID), `declined`. Put any other note in the pieces column.
    Observations never steer drafts; only approved rules do. If observation storage isn't allowed, list them in the reply instead.
 4. Propose a compact, concrete update with a rule ID, scope, confidence, example if approved, and date. Show old versus proposed rule and what future drafts would do differently.
 5. Present all proposed rules together so the author can approve, reject or edit them in one reply. Do not silently persist profile changes. A request to learn from edits authorizes analysis; the saved rule still needs confirmation. No rule changes without a reviewable proposal.

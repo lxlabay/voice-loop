@@ -1,6 +1,13 @@
 # Evaluation status
 
-**Changes after v0.1.0 have not been evaluated on a model.** This covers the storage location, saved drafts, voice anchors, observation counting, the new description, cases V11–V13 and the trigger checks.
+## 2026-12-28 (after v0.1.0)
+
+- **Model:** Claude Opus 5.6, each case once, in a separate agent with an empty context and no sight of the acceptance criteria.
+- **Cases:** V01–V13 met their acceptance criteria. For V11 and V12 the profile and drafts were real files in a test home folder rather than pasted text, and the writes to disk were checked. V13 described a temporary cloud workspace in the setup.
+- **Weak spots found and fixed:** drafting from pasted samples also returned a full profile nobody asked for (V04, V10); a draft closed on a question the samples didn't support (V04); observation statuses were free text (V11, V12). Those four cases were rerun after the fix and passed; the other nine ran on the version just before it.
+- **Trigger checks:** 7 of 7 as expected, simulated by asking a model to choose from skill descriptions, not measured in a live host.
+
+Limits: one run per case, one model, synthetic authors, and grading by the same assistant that edited the skill. The comparison with and without the skill has not been run, so this says nothing about whether drafts sound closer to a real author.
 
 ## v0.1.0
 
