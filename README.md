@@ -6,7 +6,7 @@ Voice Loop is a portable [Agent Skill](https://agentskills.io/specification) for
 
 It does not train a model, claim to detect AI-written text, invent your experience, post for you, or require a paid third-party service. Profiles are private and separate from the public skill.
 
-## See the feedback loop
+## How the feedback loop works
 
 ```mermaid
 flowchart LR
@@ -16,25 +16,19 @@ flowchart LR
     D --> E["Your edits"]
     E --> F["Proposed profile update"]
     F -->|"You approve"| B
+    F -->|"You decline"| G["Keep existing profile"]
 ```
 
-**Example** (fictional data, illustrative workflow; not a measured result).
-
-An author shares: *“30 teams tested a workflow, 9 used it again. There was no control group.”*
-
-| Initial draft | Author's final edit |
+| Stage | What Voice Loop does |
 |---|---|
-| Our trial showed promising repeat usage. Nine out of thirty teams returned to the workflow, suggesting that we should explore what encourages adoption. | Nine of the thirty teams used the workflow again. I wouldn't call that a win yet. There was no control group. I'd start by asking those nine teams what made them come back. |
+| **Calibrate** | Analyzes genuine writing samples and what the author wants to communicate; records supported patterns and uncertainty. |
+| **Draft** | Turns the author's own thoughts into channel-appropriate text using their current profile. |
+| **Review** | Evaluates the draft against the evidence, purpose, voice and factual guardrails. |
+| **Learn** | Compares the initial draft with the author's final version. Identifies actual changes and proposes scoped, evidence-based profile updates. |
 
-Voice Loop separates the author's change from its interpretation:
+The author reviews each proposed rule and can approve, modify or reject it. Only approved changes go into a private, versioned profile. On the next draft, the skill reads the updated profile. This is how editorial feedback accumulates instead of disappearing at the end of a conversation.
 
-- **Observed:** They replaced a broad assessment with a measured result and named the limitation. They added a specific next question.
-- **Proposed rule:** For evidence-led posts, state the observed result before interpreting it; include relevant limitations and a concrete next step. Avoid treating an early signal as proof.
-- **Before saving:** Ask the author to confirm whether the preference applies to future posts, only this channel, or just this case.
-
-If the author approves, the profile receives the scoped rule, its source, date and confidence. The next draft uses the updated profile. If they decline, nothing changes.
-
-> The public skill never includes the author's private examples or profile. No automatic publishing, no extra scoring service.
+The cycle can be repeated across LinkedIn posts, comments, newsletters and other formats without imposing a single voice on every channel. There is no model training, no automatic posting, and no external scoring service. Cross-host reuse requires supplying the same private profile or an explicitly authorized shared location.
 
 ## Install
 
