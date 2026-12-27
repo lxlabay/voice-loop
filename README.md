@@ -26,7 +26,21 @@ flowchart LR
 | **Review** | Evaluates the draft against the evidence, purpose, voice and factual guardrails. |
 | **Learn** | Compares the initial draft with the author's final version. Identifies actual changes and proposes scoped, evidence-based profile updates. |
 
-The author reviews each proposed rule and can approve, modify or reject it. Only approved changes go into a private, versioned profile. On the next draft, the skill reads the updated profile. This is how editorial feedback accumulates instead of disappearing at the end of a conversation.
+### A short example
+
+A made-up author, to show one turn of the loop:
+
+| Step | Text |
+|---|---|
+| Draft | "This was a real breakthrough for our approval process." |
+| Published | "I noticed approvals took nine days. Now they take four." |
+| Observation | Replaced a general evaluation with the measured detail (LinkedIn, first time). |
+| The same edit in a second post | Proposed rule: "On LinkedIn, open with the measured detail, not a verdict on it." Confidence: TENTATIVE. |
+| Author replies "yes" | The rule is saved and used in the next draft. |
+
+A single edit is only logged. It becomes a proposed rule when it recurs in another piece, or right away if you say it is a standing preference.
+
+The author reviews each proposed rule and can approve, modify or reject it. Only approved rules shape future drafts. The profile is private and keeps a change history. On the next draft, the skill reads the updated profile. This is how editorial feedback accumulates instead of disappearing at the end of a conversation.
 
 The cycle can be repeated across LinkedIn posts, comments, newsletters and other formats without imposing a single voice on every channel. There is no model training, no automatic posting, and no external scoring service. Cross-host reuse requires supplying the same private profile or an explicitly authorized shared location.
 
@@ -52,7 +66,20 @@ For an account with custom skill uploads, select the entire `voice-loop` folder,
 | Review | "Tell me where this draft stops sounding like me and flag unsupported claims." |
 | Learn | "Here's my draft and what I actually published. What can we learn from my edits?" |
 
-Start with 3–10 authentic examples, grouped by language and audience. Voice Loop distinguishes genuine writing from AI-assisted drafts and user-approved edits. You can draft before calibration, but the result is provisional. The learning mode proposes specific edits, asks you to approve them, and records only approved changes at an authorized private location. Keep a single voice-profile file for use across hosts; manually supply it when automatic storage or synchronization is not available.
+Start with 3–10 authentic examples, grouped by language and audience. Voice Loop distinguishes genuine writing from AI-assisted drafts and user-approved edits. You can draft before calibration, but the result is provisional. The learning mode proposes specific edits, asks you to approve them, and records only approved changes at an authorized private location.
+
+## Where your data lives
+
+By default, everything stays in `~/.voice-loop/` on your computer: `profile.md`, plus `drafts/` if you allow it. Saved drafts let you come back days later with only the published version. Voice Loop asks before the first write.
+
+The folder is outside the skill on purpose: **reinstalling the skill replaces its folder, so a profile kept inside it would be lost.** If you have one at `references/private-author-profile.md`, move it before updating:
+
+```bash
+mkdir -p ~/.voice-loop
+cp -n <skill-folder>/references/private-author-profile.md ~/.voice-loop/profile.md
+```
+
+In web chats without a lasting disk, Voice Loop returns the updated profile for you to keep and attach next time.
 
 ## Privacy and reliability
 

@@ -1,9 +1,11 @@
 # Author voice profile
 
-Status: provisional / reviewed / calibrated
+Status: provisional / reviewed / calibrated (per channel and language; criteria in calibration.md)
 Last reviewed: YYYY-MM-DD
 Owner / scope: [author and channels]
 Languages: [indicate evidence separately per language]
+Storage permissions: [profile / drafts / observations; date granted]
+Held-out sample: [title or link, date, channel; or none]
 
 ## Author's thinking
 - [topic/stance only if supported]
@@ -16,6 +18,10 @@ Languages: [indicate evidence separately per language]
 - [humor, punctuation and endings]
 - [what should be avoided; mark explicit vs inferred]
 
+## Voice anchors
+Verbatim excerpts by the author, 3–5 per channel and language, each approved for storage.
+- [channel, language, source, date] "[1–4 sentences]" Shows: [habit]
+
 ## Channel guidance
 - [channel and register, language, audience, examples; avoid assuming a single voice]
 
@@ -23,6 +29,11 @@ Languages: [indicate evidence separately per language]
 | Rule ID | Observation | Confidence | Source, date, author provenance | Exceptions |
 |---|---|---|---|---|
 | R01 | | | | |
+
+## Observations
+Not rules yet; never applied to drafts.
+| Observed edit | Channel, language | Pieces and dates | Count | Status: open / proposed / promoted / declined |
+|---|---|---|---|---|
 
 ## Factual guardrails
 - [facts allowed, unknowns, client-identifying details prohibited; do not store confidential facts unnecessarily]
