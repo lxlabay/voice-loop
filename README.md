@@ -6,6 +6,36 @@ Voice Loop is a portable [Agent Skill](https://agentskills.io/specification) for
 
 It does not train a model, claim to detect AI-written text, invent your experience, post for you, or require a paid third-party service. Profiles are private and separate from the public skill.
 
+## See the feedback loop
+
+```mermaid
+flowchart LR
+    A["Your ideas and writing"] --> B["Calibrate"]
+    B --> C["Draft"]
+    C --> D["Review"]
+    D --> E["Your edits"]
+    E --> F["Proposed profile update"]
+    F -->|"You approve"| B
+```
+
+**Example** (fictional data, illustrative workflow; not a measured result).
+
+An author shares: *“30 teams tested a workflow, 9 used it again. There was no control group.”*
+
+| Initial draft | Author's final edit |
+|---|---|
+| Our trial showed promising repeat usage. Nine out of thirty teams returned to the workflow, suggesting that we should explore what encourages adoption. | Nine of the thirty teams used the workflow again. I wouldn't call that a win yet. There was no control group. I'd start by asking those nine teams what made them come back. |
+
+Voice Loop separates the author's change from its interpretation:
+
+- **Observed:** They replaced a broad assessment with a measured result and named the limitation. They added a specific next question.
+- **Proposed rule:** For evidence-led posts, state the observed result before interpreting it; include relevant limitations and a concrete next step. Avoid treating an early signal as proof.
+- **Before saving:** Ask the author to confirm whether the preference applies to future posts, only this channel, or just this case.
+
+If the author approves, the profile receives the scoped rule, its source, date and confidence. The next draft uses the updated profile. If they decline, nothing changes.
+
+> The public skill never includes the author's private examples or profile. No automatic publishing, no extra scoring service.
+
 ## Install
 
 For local Claude Code, Codex and similar compatible agents (requires Node.js):
