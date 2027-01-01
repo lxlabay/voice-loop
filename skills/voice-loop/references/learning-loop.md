@@ -20,6 +20,21 @@ For every meaningful difference:
 5. Present all proposed rules together so the author can approve, reject or edit them in one reply. Do not silently persist profile changes. A request to learn from edits authorizes analysis; the saved rule still needs confirmation. No rule changes without a reviewable proposal.
 6. On explicit approval and an authorized private storage location, edit only the relevant profile fields, preserve history/unrelated content, re-read the result, and report which rules actually saved. If persistence isn't available, return a patch/profile to save manually. Never write into a public checkout, upload a private profile publicly, or invent cross-provider synchronization.
 
+## Add new texts to an existing profile
+
+Use this when the author brings more of their own writing, not an edited draft.
+
+1. Confirm that the texts belong to the profile's owner. Sort them as described under Uploaded files in [Calibration](calibration.md).
+2. Skip pieces already listed under Sources, so that one text is never counted twice. If the profile has no Sources list, take the pieces named in its evidence table and ask about any doubtful match.
+3. Compare the new pieces with each existing rule in the same channel and language:
+   - **Supports it:** add the source. Propose moving TENTATIVE to OBSERVED once 3 separate pieces support it.
+   - **Contradicts it:** show both examples and ask whether the style changed, depends on context, or the rule is wrong. Never override a CONFIRMED rule with inferred evidence.
+   - **Shows a new pattern:** propose a new rule with its evidence count. A new channel or language gets its own rules and stays provisional.
+4. Suggest a new or better voice anchor if one of the texts shows a habit more clearly. If the profile has no held-out sample and there are now 4 or more genuine pieces, set aside one of the new ones.
+5. Present what would be added, strengthened, changed or retired in one short list. Apply only what the author approves. Then update Sources and Change history.
+
+Texts by the author are stronger evidence than AI drafts they edited. Keep the two apart.
+
 ## Close the loop
 
 Compare the next draft with the held-out sample recorded in the profile, if there is one, and the approved rules; ask the user to judge which version better matches their view. Track revisions requested, rule conflicts, and approved learning deltas only when the user wants a record. If the author's style changes, separate temporary shifts from durable changes and update the scope. Treat high impressions/downvotes as content/distribution signals, not proof of voice fidelity. Choosing to keep the draft as-is is valid feedback, not automatically a new rule.

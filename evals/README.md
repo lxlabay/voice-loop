@@ -1,8 +1,8 @@
 # Evaluation status
 
-## Not yet run: V14–V16
+## Not yet run: V14–V19
 
-Added with the change that asks for the author's own material before drafting. Neither these cases nor V01–V13 have been run on the changed instructions. Run V14–V16 first, then V03, V04 and V10: those three supply usable material and should still produce a draft without extra questions.
+V14–V16 cover asking for the author's own material before drafting. V17–V19 cover uploaded texts, extending a profile and keeping authors apart. Neither these cases nor V01–V13 have been run on the changed instructions. Run V14–V19 first, then V01, V02, V03, V04 and V10. V03, V04 and V10 supply usable material and should still produce a draft without extra questions.
 
 ## 2026-12-28 (after v0.1.0)
 

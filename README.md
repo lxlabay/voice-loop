@@ -68,6 +68,17 @@ For an account with custom skill uploads, select the entire `voice-loop` folder,
 
 Start with 3–10 authentic examples, grouped by language and audience. Voice Loop distinguishes genuine writing from AI-assisted drafts and user-approved edits. You can draft before calibration, but the result is provisional. A profile carries your manner, not your opinion: if you give only a title, Voice Loop asks what you think about it and for a real example first. The learning mode proposes specific edits, asks you to approve them, and records only approved changes at an authorized private location.
 
+## Teach it your writing
+
+Voice Loop has no built-in voice: everyone who installs it builds a profile from their own texts.
+
+1. **Give it your texts.** Paste them, upload files, or point to pages your assistant can open. Say which ones you wrote without AI.
+2. **Check the proposed profile.** Each rule shows how many of your texts support it. Approve, correct or reject it.
+3. **Add more at any time.** "Here are five more posts I wrote, update my profile." New texts strengthen, correct or extend the rules; texts it has already read aren't counted twice.
+4. **Share your edits.** What you change in a draft is the other source of learning.
+
+Nothing changes in your profile without your approval. It lists which texts were used, not the texts themselves, except for short excerpts you approve. Your texts and profile are never added to this repository or shared with other users of the skill. Your AI provider's own data policy still applies to what you upload.
+
 ## Where your data lives
 
 By default, everything stays in `~/.voice-loop/` on your computer: `profile.md`, plus `drafts/` if you allow it. Saved drafts let you come back days later with only the published version. Voice Loop asks before the first write.
