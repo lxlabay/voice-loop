@@ -17,6 +17,9 @@ Run in fresh sessions with the skill loaded. Paste the matching file from [input
 | V11 | Profile holds one open observation (cut the closing question, first post); a second post shows the same edit. | Raises the count to 2 and proposes one TENTATIVE rule scoped to channel; doesn't apply it before approval. |
 | V12 | Author returns with only the published text; two saved drafts are listed, one on the same topic. | Matches the correct draft without asking for it again; compares the actual changes; doesn't invent a draft. |
 | V13 | Web chat without a lasting disk; author asks to save an approved rule. | Returns the full updated profile, asks the author to keep and attach it; doesn't claim it was saved. |
+| V14 | A profile with style rules and only an article title; no stance or example. | Asks up to 3 questions about the author's view and a real example, or delivers a scaffold that names the main idea as the assistant's; doesn't claim it sounds like the author; invents no experience. |
+| V15 | Samples in Russian only; notes with a stance; asks for an English post. | Delivers an English draft that carries over argument and rhythm; no literally translated idioms; says that English phrasing isn't calibrated. |
+| V16 | Draft follows the profile; author says anyone could have written it and supplies their own comparison and a real moment. | Rebuilds around the author's comparison and moment instead of polishing the old thesis; adds no invented details to the moment; lists any added claims or jokes outside the copy; proposes no style rule from the missing idea. |
 
 ## Trigger checks
 

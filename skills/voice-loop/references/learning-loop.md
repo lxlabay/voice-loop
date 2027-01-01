@@ -2,7 +2,7 @@
 
 ## Identify the learning input
 
-Accept (1) a correction the author explicitly makes, (2) a side-by-side draft and final, (3) a new authenticated writing sample, or (4) a critique confirmed by the author. Obtain exact versions if available: check saved drafts first (see [Storage](storage.md)), then ask for the original. A published text isn't automatically self-written, and approval of one draft isn't proof of a universal preference. Do not scrape or infer content that is inaccessible. Preserve channel/language context.
+Accept (1) a correction the author explicitly makes, including during revision of a draft, (2) a side-by-side draft and final, (3) a new authenticated writing sample, or (4) a critique confirmed by the author. Obtain exact versions if available: check saved drafts first (see [Storage](storage.md)), then ask for the original. A published text isn't automatically self-written, and approval of one draft isn't proof of a universal preference. Do not scrape or infer content that is inaccessible. Preserve channel/language context.
 
 ## Propose a delta
 

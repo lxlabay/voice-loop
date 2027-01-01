@@ -1,5 +1,9 @@
 # Evaluation status
 
+## Not yet run: V14–V16
+
+Added with the change that asks for the author's own material before drafting. Neither these cases nor V01–V13 have been run on the changed instructions. Run V14–V16 first, then V03, V04 and V10: those three supply usable material and should still produce a draft without extra questions.
+
 ## 2026-12-28 (after v0.1.0)
 
 - **Model:** Claude Opus 5.6, each case once, in a separate agent with an empty context and no sight of the acceptance criteria.

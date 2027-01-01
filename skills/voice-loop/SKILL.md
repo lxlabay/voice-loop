@@ -7,6 +7,8 @@ description: Writes, reviews and refines text in the author's own voice, using a
 
 An editorial workflow with four modes: calibrate, draft, review, learn. The user's own judgment is the source of truth. This is profile-based adaptation, not model training.
 
+The linked reference files sit next to this file. If they are missing because only SKILL.md was installed, read them from `https://raw.githubusercontent.com/lxlabay/voice-loop/main/skills/voice-loop/references/<file>`. If that fails too, say so and continue with the rules on this page.
+
 ## Start
 
 1. Identify the author, audience, channel, language, goal and mode. Reuse supplied answers; ask only for missing decisions that materially affect the result.
@@ -22,7 +24,7 @@ Read [Calibration](references/calibration.md) and [Profile template](references/
 
 ### Draft — turn a thought into a post
 
-Read [Draft and review](references/draft-review.md). Extract the user's own argument and evidence before drafting. Prefer one compelling editorial angle; if material supports different interpretations, ask the user to choose. Write for the chosen channel: a LinkedIn post, a Reddit discussion, a reply, or a longer piece each has a different register. For communities that prohibit AI-written content, provide discussion points for the author to write independently, not a finished submission. Respect the user's requested language and retain natural phrasing. Keep optional visual ideas separate from the copy. If the author has allowed draft storage, save the delivered version so that Learn can compare it later, even in another session.
+Read [Draft and review](references/draft-review.md). Extract the user's own argument and evidence before drafting. A profile supplies manner, not ideas: if the user gives only a title or topic, ask what they think about it and for one real example before writing, or label the text as a scaffold whose main idea is yours. If no samples exist in the draft's language, carry over the way of thinking, not the phrasing, and say so. Prefer one compelling editorial angle; if material supports different interpretations, ask the user to choose. Write for the chosen channel: a LinkedIn post, a Reddit discussion, a reply, or a longer piece each has a different register. For communities that prohibit AI-written content, provide discussion points for the author to write independently, not a finished submission. Respect the user's requested language and retain natural phrasing. Keep optional visual ideas separate from the copy. If the author has allowed draft storage, save the delivered version so that Learn can compare it later, even in another session.
 
 ### Review — act as an editor
 
@@ -30,7 +32,7 @@ Read [Draft and review](references/draft-review.md). Assess the draft against th
 
 ### Learn — refine from feedback
 
-Read [Learning loop](references/learning-loop.md) and [Storage](references/storage.md). If the user supplies only the final text, look for the matching saved draft before asking for it. Compare an identified draft with the author's accepted changes or actually published version. Separate what changed from your interpretation of why. Log a one-time edit as an observation; propose a precise dated rule when the author states a standing preference or the same edit recurs in separate pieces. Change rules only after the user approves, then report exactly what persisted. Keep the final edited example separately from an original author-written sample. Do not use engagement as proof of style quality. Never claim access to a final post, stored profile or synchronization that has not been verified.
+Corrections made while revising a draft count as feedback too: once the piece is accepted, offer once to learn from them. Read [Learning loop](references/learning-loop.md) and [Storage](references/storage.md). If the user supplies only the final text, look for the matching saved draft before asking for it. Compare an identified draft with the author's accepted changes or actually published version. Separate what changed from your interpretation of why. Log a one-time edit as an observation; propose a precise dated rule when the author states a standing preference or the same edit recurs in separate pieces. Change rules only after the user approves, then report exactly what persisted. Keep the final edited example separately from an original author-written sample. Do not use engagement as proof of style quality. Never claim access to a final post, stored profile or synchronization that has not been verified.
 
 ## Privacy and portability
 
