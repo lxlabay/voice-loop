@@ -11,6 +11,17 @@ Collect 3–10 genuine examples, preferably from different posts on the same cha
 
 With 4 or more genuine samples, set one aside per main channel before analysis and don't use it to form rules. Record it in the profile as the held-out sample; it is used to check later drafts. With fewer samples, use them all and record that no held-out sample exists.
 
+## Uploaded files and collections
+
+Authors may upload files, a folder or an export, or point to pages, instead of pasting text. Before analysis:
+1. Split the material into separate pieces. List each with title, date if known, channel and language, and say which files you could not read. Don't guess their content.
+2. Leave out what isn't a sample of the author's prose: content plans, reading lists, templates, other people's posts, comments and quoted text. Count versions or translations of one piece as one piece for evidence; keep the versions in each language.
+3. Ask one authorship question for the whole set: which pieces did you write yourself, and which were drafted or edited with AI? Uploading a file doesn't prove authorship. If the author has already said, don't ask again. Until they answer, mark the pieces unverified and the profile provisional.
+4. If there are more than about 10 usable pieces per channel and language, start with a varied selection that favors recent ones, and say what you left for later. Mention it if older and newer texts clearly differ.
+5. Ignore passwords, contact details, and health, family or client information in the files. Never copy them into the profile; if you see a credential, warn the author without repeating it.
+
+Record the pieces you used under Sources in the profile, already in the first proposal and not only in the message around it: title or link, date, channel, language and who wrote it. Don't store the texts themselves or copy the uploaded files anywhere.
+
 ## Analyze
 
 Build a compact profile with these dimensions:

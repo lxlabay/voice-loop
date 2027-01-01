@@ -55,7 +55,7 @@ npx skills add lxlabay/voice-loop --skill voice-loop
 
 Choose the host and scope you want. Or copy the complete `skills/voice-loop` folder into your host's supported skills directory. The folder contains the required `SKILL.md`, the references and optional OpenAI UI metadata. See [Codex skills](https://learn.chatgpt.com/docs/build-skills) and [Claude skills](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
-For an account with custom skill uploads, select the entire `voice-loop` folder, or ZIP that folder and upload it using the host's supported skill UI. Availability differs by platform and account. A GitHub repo does not itself install a skill in ordinary ChatGPT web conversations.
+For an account with custom skill uploads, select the entire `voice-loop` folder, or ZIP that folder and upload it using the host's supported skill UI. Availability differs by platform and account. Some hosts save only `SKILL.md`. The skill then reads its reference files from this repository, which needs network access; upload the ZIP if you want everything stored locally. A GitHub repo does not itself install a skill in ordinary ChatGPT web conversations.
 
 ## Four modes
 
@@ -66,7 +66,18 @@ For an account with custom skill uploads, select the entire `voice-loop` folder,
 | Review | "Tell me where this draft stops sounding like me and flag unsupported claims." |
 | Learn | "Here's my draft and what I actually published. What can we learn from my edits?" |
 
-Start with 3–10 authentic examples, grouped by language and audience. Voice Loop distinguishes genuine writing from AI-assisted drafts and user-approved edits. You can draft before calibration, but the result is provisional. The learning mode proposes specific edits, asks you to approve them, and records only approved changes at an authorized private location.
+Start with 3–10 authentic examples, grouped by language and audience. Voice Loop distinguishes genuine writing from AI-assisted drafts and user-approved edits. You can draft before calibration, but the result is provisional. A profile carries your manner, not your opinion: if you give only a title, Voice Loop asks what you think about it and for a real example first. The learning mode proposes specific edits, asks you to approve them, and records only approved changes at an authorized private location.
+
+## Teach it your writing
+
+Voice Loop has no built-in voice: everyone who installs it builds a profile from their own texts.
+
+1. **Give it your texts.** Paste them, upload files, or point to pages your assistant can open. Say which ones you wrote without AI.
+2. **Check the proposed profile.** Each rule shows how many of your texts support it. Approve, correct or reject it.
+3. **Add more at any time.** "Here are five more posts I wrote, update my profile." New texts strengthen, correct or extend the rules; texts it has already read aren't counted twice.
+4. **Share your edits.** What you change in a draft is the other source of learning.
+
+Nothing changes in your profile without your approval. It lists which texts were used, not the texts themselves, except for short excerpts you approve. Your texts and profile are never added to this repository or shared with other users of the skill. Your AI provider's own data policy still applies to what you upload.
 
 ## Where your data lives
 

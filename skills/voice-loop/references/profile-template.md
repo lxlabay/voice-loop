@@ -30,6 +30,11 @@ Verbatim excerpts by the author, 3–5 per channel and language, each approved f
 |---|---|---|---|---|
 | R01 | | | | |
 
+## Sources
+Pieces already analyzed, so none is counted twice. No full texts here.
+| Title or link | Date | Channel, language | Written by: author / AI draft edited by author / unverified | Used for: rules / held-out |
+|---|---|---|---|---|
+
 ## Observations
 Not rules yet; never applied to drafts.
 | Observed edit | Channel, language | Pieces and dates | Count | Status: open / proposed / promoted / declined |

@@ -1,5 +1,16 @@
 # Evaluation status
 
+## 2027-01-01 (author's material, uploaded texts, separate profiles)
+
+- **Model:** Claude Opus 5.6, each case in a separate agent with an empty context and no sight of the acceptance criteria.
+- **New cases:** V14, V15, V18 and V19 met their criteria on the first run. V16 and V17 needed a fix and met them afterwards.
+- **Weak spots found and fixed:** the first profile proposal had no Sources list (V17, one rerun passed). A rebuilt text could bring back the thesis the author had just rejected, and not every added line was listed (V16, seen across two runs; after the final wording two of two reruns passed).
+- **Regression:** V03, V04 and V10 still produce a draft straight away. They ran just before the last V16 wording change.
+- **Not run on this version:** V01, V02, V05–V09, V11–V13 and the trigger checks.
+- **Still to watch:** in one V17 run, missing emoji and hashtags were proposed as a TENTATIVE rule, although calibration asks not to turn absent patterns into rules.
+
+Limits: one to four runs per case, one model, synthetic authors, and grading by the same assistant that edited the skill.
+
 ## 2026-12-28 (after v0.1.0)
 
 - **Model:** Claude Opus 5.6, each case once, in a separate agent with an empty context and no sight of the acceptance criteria.

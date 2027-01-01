@@ -11,6 +11,8 @@ Default private workspace, outside the skill folder and outside any repository:
   authors/<name>/       same layout for each additional author
 ```
 
+Each person has their own profile. Before using or updating one, check its Owner / scope line against the current author; on a shared computer or in a shared project, ask if it is unclear. Never combine texts, rules or anchors from two people, and don't show one person's profile to another.
+
 An explicit location from the user takes precedence. Never store private files in the skill folder, which is replaced on reinstall, or in a public checkout.
 
 If an older installation has `references/private-author-profile.md` inside the skill folder, use it, warn that a reinstall will delete it, and offer to copy it to the default location. Never overwrite an existing profile there: show the differences and ask.
