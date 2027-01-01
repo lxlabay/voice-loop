@@ -20,7 +20,7 @@ Authors may upload files, a folder or an export, or point to pages, instead of p
 4. If there are more than about 10 usable pieces per channel and language, start with a varied selection that favors recent ones, and say what you left for later. Mention it if older and newer texts clearly differ.
 5. Ignore passwords, contact details, and health, family or client information in the files. Never copy them into the profile; if you see a credential, warn the author without repeating it.
 
-Record the pieces you used under Sources in the profile: title or link, date, channel, language and who wrote it. Don't store the texts themselves or copy the uploaded files anywhere.
+Record the pieces you used under Sources in the profile, already in the first proposal and not only in the message around it: title or link, date, channel, language and who wrote it. Don't store the texts themselves or copy the uploaded files anywhere.
 
 ## Analyze
 

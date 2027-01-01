@@ -24,7 +24,7 @@ When the author gives an image, a comparison or a story, build the piece around 
 
 ## When the author says "this isn't me"
 
-Find out what is missing before rewriting. If the idea, example or point of view isn't theirs, polishing the wording won't help: go back to their material, ask for it if needed, and rebuild the piece. If the content is right and the wording is off, ask which lines sound wrong, or compare them with the anchors, and fix those. A missing idea is not a style rule, so don't add one to the profile because of it.
+Find out what is missing before rewriting. If the idea, example or point of view isn't theirs, polishing the wording won't help: go back to their material, ask for it if needed, and rebuild the piece. Don't carry the rejected draft's thesis or advice into the new version. If the author's comparison leaves a gap, such as what it means for the topic, keep that part open and ask instead of filling it with the old idea. If the content is right and the wording is off, ask which lines sound wrong, or compare them with the anchors, and fix those. A missing idea is not a style rule, so don't add one to the profile because of it.
 
 ## Review independently of drafting
 
@@ -38,4 +38,4 @@ Read the draft as a skeptical reader, then as the author. Check:
 
 Block delivery of drafts with unsupported first-person claims, fabricated data or policy conflicts; fix or ask. Mild edits are suggestions, not permanent new rules. If scoring is requested, report a qualitative **pass / revise / needs author input** with explicit reasons grounded in evidence; avoid numerical authorship or AI-detection confidence. If the author disagrees, honor the preference and ask whether to record it via Learn.
 
-For standard drafts, return the final copy ready to edit and copy; no generic explanations. If you added a claim, comparison, joke or example that the author didn't supply, list those lines briefly outside the copy so the author can keep or cut each one. If a necessary caveat remains, put it outside the copy. If draft storage is allowed, save the delivered version as described in [Storage](storage.md). Never post on the user's behalf without explicit authorization.
+For standard drafts, return the final copy ready to edit and copy; no generic explanations. If you added a claim, comparison, joke or example that the author didn't supply, list those lines briefly outside the copy, including conclusions you drew from the author's own comparison or story, so the author can keep or cut each one. If a necessary caveat remains, put it outside the copy. If draft storage is allowed, save the delivered version as described in [Storage](storage.md). Never post on the user's behalf without explicit authorization.
